@@ -21,8 +21,32 @@ class StudentPersonal(models.Model):
      stu_hobbies =  
      stu_languagesknown =  
 class StudentSkills(models.Model):  
+     stu_rollno =   
+     skill =      
 class StudentEduQualification(models.Model):  
-class StudentProjects(models.Model):  
+     stu_rollno =  
+     class =  
+     institute =  
+     board =  
+     yearOfPass =  
+     marksObtained =   
+class StudentProjects(models.Model): 
+     stu_rollno =  
+     projectName =  
+     technologiesUsed =  
+     projectDescription =  
 class StudentCertifications(models.Model):  
-class StudentAwards(models.Model):  
+     stu_rollno =  
+     certificateType =  
+     event =  
+     heldOn =  
+     heldAt =
+     topic =       
+class StudentAwards(models.Model):
+     stu_rollno =  
+     wonAt =  
+     topic =  
+     wonOn =    
 class StudentActivities(models.Model):  
+    stu_rollno =  
+    activity =  
