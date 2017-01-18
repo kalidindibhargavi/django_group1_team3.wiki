@@ -12,6 +12,8 @@ class StudentContactDetails(models.Model):
     stu_homephone =  models.IntegerField()  
     stu_mobilephone =  models.IntegerField()  
     stu_emailid =  models.CharField(max_length=40)  
+
+
 class StudentPersonal(models.Model):  
      MARITAL_STATUS= (  
         ('Single', 'Single'),  
@@ -24,9 +26,13 @@ class StudentPersonal(models.Model):
      stu_maritalstatus =  models.CharField(max_length=7, choices=MARITAL_STATUS)  
      stu_hobbies =  models.CharField(max_length=100)  
      stu_languagesknown =  models.CharField(max_length=100)    
+
+
 class StudentSkills(models.Model):  
      stu_rollno =  models.ForeignKey(StudentContactDetails)   
      skill =  models.CharField(max_length=30)  
+
+
 class StudentEduQualification(models.Model):  
      stu_rollno =  models.ForeignKey(StudentContactDetails)  
      class =  models.CharField(max_length=15)  
@@ -34,11 +40,15 @@ class StudentEduQualification(models.Model):
      board =  models.CharField(max_length=30)  
      yearOfPass =  models.IntegerField()  
      marksObtained =   models.IntegerField()  
+
+
 class StudentProjects(models.Model): 
      stu_rollno =  models.ForeignKey(StudentContactDetails)  
      projectName =  models.CharField(max_length=50)  
      technologiesUsed =  models.CharField(max_length=100)  
      projectDescription =  models.CharField(max_length=300)  
+
+
 class StudentCertifications(models.Model):  
      CERTIFICATE_TYPE = (  
         ('Participated', 'Participated'),  
@@ -54,11 +64,15 @@ class StudentCertifications(models.Model):
      heldOn =  models.DateField()  
      heldAt =  models.CharField(max_length=30)  
      topic =   models.CharField(max_length=30)  
+
+
 class StudentAwards(models.Model):  
      stu_rollno =  models.ForeignKey(StudentContactDetails)  
      wonAt =  models.CharField(max_length=30)  
      topic =  models.CharField(max_length=50)  
      wonOn =    models.DateField()  
+
+
 class StudentActivities(models.Model):  
     stu_rollno =  models.ForeignKey(StudentContactDetails)  
     activity =  models.CharField(max_length=30)  
