@@ -35,7 +35,7 @@ class StudentSkills(models.Model):
 
 class StudentEduQualification(models.Model):  
      stu_rollno =  models.ForeignKey(StudentContactDetails)  
-     class =  models.CharField(max_length=15)  
+     course =  models.CharField(max_length=15)  
      institute =  models.CharField(max_length=30)  
      board =  models.CharField(max_length=30)  
      yearOfPass =  models.IntegerField()  
